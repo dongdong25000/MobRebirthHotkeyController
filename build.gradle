@@ -1,0 +1,32 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.mobrebirthhotkey'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+dependencies {
+    compileOnly fileTree(dir: 'libs', include: '*.jar')
+    compileOnly fileTree(dir: 'libs/dev', include: '*.jar')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 8
+}
+
+jar {
+    archiveBaseName = 'mobrebirthhotkeycontroller'
+    archiveVersion = '1.0.0-mc1.7.10'
+    manifest {
+        attributes(
+            'Implementation-Title': 'Mob Rebirth Hotkey Controller',
+            'Implementation-Version': project.version
+        )
+    }
+}
