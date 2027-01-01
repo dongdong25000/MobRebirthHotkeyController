@@ -1,0 +1,16 @@
+[
+{
+  "modid": "mobrebirthhotkeycontroller",
+  "name": "Mob Rebirth Hotkey Controller",
+  "description": "Adds two configurable hotkeys to toggle Mob Rebirth's global rebirthchance and multimobchance settings between 0% and 100%. This mod was generated with GPT and DeepSeek AI.",
+  "version": "1.0.0",
+  "mcversion": "1.7.10",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["dongdong250"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": ["mobrebirth"]
+}
+]
